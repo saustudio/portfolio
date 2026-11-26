@@ -633,7 +633,7 @@ C# · .NET · ASP.NET · WPF · WinForms · Blazor · JavaScript · TypeScript �
 
 # 4. Браузерные расширения (Chrome)
 
-31 расширение под конкретные сайты: сбор данных, автоматизация действий, аналитика, интеграция с внутренними сервисами.
+33 расширения под конкретные сайты: сбор данных, автоматизация действий, аналитика, интеграция с внутренними сервисами.
 
 **Стек:** Chrome Extensions (Manifest V2/V3), TypeScript/JavaScript, rollup/webpack; в части проектов — Blazor + CefSharp.
 
@@ -643,6 +643,8 @@ C# · .NET · ASP.NET · WPF · WinForms · Blazor · JavaScript · TypeScript �
 | **csfloat-chrome-extension** | Работа с CSFloat |
 | **csmoney-chrome-extension** | Работа с CS.Money |
 | **shadowpay.com** | Торговая площадка скинов |
+| **dmarket.com** | CS2-маркетплейс: непрерывный парсинг P2P-лотов по фильтру страницы (курсор `pageToken`), SteamID продавца по `float` + `paintSeed` через csfloat / sih.app, ЧС, уведомления в Telegram |
+| **bynogame.com** | CS2-маркетплейс: перехват листингов через `webRequest`, SteamID продавца по `float` + `paintSeed`, пропуск скрытых характеристик, локальная база (ЧС), кэш, задержки, Telegram-уведомления |
 | **white.market** | Маркет скинов |
 | **buff.market** | Покупка/продажа предметов |
 | **gamerpay.gg** | Торговая площадка |
