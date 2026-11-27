@@ -645,6 +645,7 @@ C# · .NET · ASP.NET · WPF · WinForms · Blazor · JavaScript · TypeScript �
 | **shadowpay.com** | Торговая площадка скинов |
 | **dmarket.com** | CS2-маркетплейс: непрерывный парсинг P2P-лотов по фильтру страницы (курсор `pageToken`), SteamID продавца по `float` + `paintSeed` через csfloat / sih.app, ЧС, уведомления в Telegram |
 | **bynogame.com** | CS2-маркетплейс: перехват листингов через `webRequest`, SteamID продавца по `float` + `paintSeed`, пропуск скрытых характеристик, локальная база (ЧС), кэш, задержки, Telegram-уведомления |
+| **dashskins.gg** | P2P-маркетплейс CS2: парсинг объявлений по фильтрам страницы, непрерывная пагинация API, сопоставление лота по `float` + `paintSeed`, поиск SteamID продавца через csfloat / sih.app, локальная база (ЧС), выгрузка SteamID, кэширование, Telegram-уведомления |
 | **white.market** | Маркет скинов |
 | **buff.market** | Покупка/продажа предметов |
 | **gamerpay.gg** | Торговая площадка |
